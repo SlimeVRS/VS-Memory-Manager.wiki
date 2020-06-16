@@ -3,10 +3,9 @@
 ### Descripción del problema:
 * [Descripción del proyecto](https://github.com/SlimeVRS/VS-Memory-Manager/wiki/Descripcion)
 ### Planificación y administración del proyecto:
-* Lista de features : 
-* Historias de usuario : 
-* Distribución de historias de usuario por criticalidad : 
-* Plan de Iteraciones : 
+* [Lista de features](https://github.com/SlimeVRS/VS-Memory-Manager/projects/2)
+* [Historias de usuario | Criticalidad](https://github.com/SlimeVRS/VS-Memory-Manager/projects/3)
+* [Plan de Iteraciones](https://github.com/SlimeVRS/VS-Memory-Manager/projects/4)
 * Descomposicion en tareas : 
 * Asignación de tareas : 
 ### Diagrama de clases:
