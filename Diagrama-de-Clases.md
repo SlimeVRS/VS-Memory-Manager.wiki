@@ -1,0 +1,1 @@
+![](https://github.com/SlimeVRS/VS-Memory-Manager/blob/master/Diagrama%20de%20Clases.png)
