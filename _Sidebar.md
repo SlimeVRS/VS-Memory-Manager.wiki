@@ -17,5 +17,6 @@
 * [Algoritmos](https://github.com/SlimeVRS/VS-Memory-Manager/wiki/Algoritmos-Desarrollados)
 ### Bugs:
 * Problemas encontrados: 
+* [Bug en Cadena](https://github.com/SlimeVRS/VS-Memory-Manager/issues/1)
 ### About:
 * Proyecto I : [About](https://github.com/SlimeVRS/VS-Memory-Manager/wiki/About)
