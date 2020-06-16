@@ -18,4 +18,4 @@
 ### Bugs:
 * Problemas encontrados: 
 ### About:
-* Proyecto I : [About](https://github.com/SkyHunter2099/TEC-Estructuras-de-Datos-II/wiki/About-%7C-Proyecto-1)
+* Proyecto I : [About](https://github.com/SlimeVRS/VS-Memory-Manager/wiki/About)
