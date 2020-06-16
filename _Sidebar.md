@@ -10,7 +10,7 @@
 * Descomposicion en tareas : 
 * Asignación de tareas : 
 ### Diagrama de clases:
-* Diagramas : 
+* [Diagramas](https://github.com/SlimeVRS/VS-Memory-Manager/wiki/Diagrama-de-Clases)
 ### Estructuras de datos desarrolladas:
 
 ### Algoritmos desarrollados:
