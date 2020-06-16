@@ -13,6 +13,6 @@
 ### Estructuras | Algoritmos desarrollados:
 * [Estructuras | Algoritmos](https://github.com/SlimeVRS/VS-Memory-Manager/wiki/Algoritmos-Desarrollados)
 ### Bugs:
-* [Bug en Cadena](https://github.com/SlimeVRS/VS-Memory-Manager/issues/1)
+* [Lista de Bugs](https://github.com/SlimeVRS/VS-Memory-Manager/projects/5)
 ### About:
 * Proyecto I : [About](https://github.com/SlimeVRS/VS-Memory-Manager/wiki/About)
