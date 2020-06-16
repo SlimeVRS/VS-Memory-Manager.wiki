@@ -1,7 +1,7 @@
 
 ## Proyecto 1:
 ### Descripción del problema:
-* [Descripción del proyecto](https://github.com/SkyHunter2099/TEC-Estructuras-de-Datos-II/wiki/Descripci%C3%B3n-del-proyecto-%7C-Proyecto-1)
+* [Descripción del proyecto](https://github.com/SlimeVRS/VS-Memory-Manager/wiki/Descripcion)
 ### Planificación y administración del proyecto:
 * Lista de features : 
 * Historias de usuario : 
