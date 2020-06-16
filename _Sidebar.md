@@ -11,7 +11,7 @@
 ### Diagrama de clases:
 * [Diagramas](https://github.com/SlimeVRS/VS-Memory-Manager/wiki/Diagrama-de-Clases)
 ### Estructuras | Algoritmos desarrollados:
-* [Algoritmos](https://github.com/SlimeVRS/VS-Memory-Manager/wiki/Algoritmos-Desarrollados)
+* [Estructuras | Algoritmos](https://github.com/SlimeVRS/VS-Memory-Manager/wiki/Algoritmos-Desarrollados)
 ### Bugs:
 * [Bug en Cadena](https://github.com/SlimeVRS/VS-Memory-Manager/issues/1)
 ### About:
