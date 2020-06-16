@@ -14,7 +14,7 @@
 ### Estructuras de datos desarrolladas:
 
 ### Algoritmos desarrollados:
-* Algoritmos : 
+* [Algoritmos](https://github.com/SlimeVRS/VS-Memory-Manager/wiki/Algoritmos-Desarrollados)
 ### Bugs:
 * Problemas encontrados: 
 ### About:
