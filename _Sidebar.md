@@ -1,5 +1,5 @@
 ## Inicio:
-* 
+* [Inicio](https://github.com/SlimeVRS/VS-Memory-Manager/wiki)
 ## Proyecto 1:
 ### Descripción del problema:
 * [Descripción del proyecto](https://github.com/SlimeVRS/VS-Memory-Manager/wiki/Descripcion)
